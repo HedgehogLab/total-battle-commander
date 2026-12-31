@@ -55,6 +55,12 @@ Keep your previous workbook. In **Control Center → Ruler’s Archive**, export
 
 </details>
 
+## Contact HedgehogLab
+
+Have a question, a suggestion or a bug report? Email [hedgehoglab.team@gmail.com](mailto:hedgehoglab.team@gmail.com). No GitHub account is required.
+
+In Commander, select **?** on the Dashboard or in Commander Home, then choose **Community**. Write your message, select **Copy** and paste the text into an email. For a bug report, include your Commander version, the steps you took and what happened. Review the text before sending. You can leave out the workbook and your profile.
+
 ---
 
 **HedgehogLab** · Built with **VBA Container Toolkit** · [Русская версия](./README.ru.md)
