@@ -1,0 +1,24 @@
+name: "Question · Вопрос"
+description: "Get help with a tool or a step. · Спроси, как пользоваться инструментом."
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        Review the text below. If the box is empty, paste your draft from **Community → Copy** or write in your own language.
+
+        Проверь текст ниже. Если поле пустое, вставь черновик из **«Сообщество» → «Копировать»** или напиши на своём языке.
+
+        **Before posting**, remove names, email addresses, file paths and passwords. Keep workbooks, profiles and reports private.
+
+        **Перед публикацией** убери имена, адреса почты, пути к файлам и пароли. Не прикладывай книгу, профиль или отчёты.
+  - type: textarea
+    id: message
+    attributes:
+      label: "Your question · Твой вопрос"
+      description: |-
+        Which tool are you using? What do you want to do, and where do you need help?
+
+        Каким инструментом ты пользуешься? Что хочешь сделать и на каком шаге нужна подсказка?
+      render: text
+    validations:
+      required: true
