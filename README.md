@@ -6,7 +6,11 @@
 
 **Commander** is a free **Total Battle** troop stacking calculator and campaign planner for desktop Excel on Windows. Work out how many troops of each type to send against an epic monster, then check how many attacks your reserves can support.
 
-> The first [GitHub release](https://github.com/HedgehogLab/total-battle-commander/releases) is in preparation. The Excel workbook is not available here yet.
+> **[Download Commander v150 for Windows](https://github.com/HedgehogLab/total-battle-commander/releases/download/v150/Commander_v150_PLAYER.zip)** · [What changed since v143](https://github.com/HedgehogLab/total-battle-commander/releases/download/v150/Commander_v150_Passport.pdf)
+>
+> The Update Center is disabled in v150. Get new versions from [Releases](https://github.com/HedgehogLab/total-battle-commander/releases).
+
+The Dashboard opens with fictional stats for Shadow Invasion. Choose **Calculate** to see a sample march. The **DEMO** label appears when all five Dashboard inputs match the sample. Before using the results in the game, check your limits, lineup and bonuses or import your previous profile.
 
 ## Plan your first march
 
@@ -60,6 +64,8 @@ Keep your previous workbook. In **Control Center → Ruler’s Archive**, export
 Have a question, a suggestion or a bug report? Email [hedgehoglab.team@gmail.com](mailto:hedgehoglab.team@gmail.com). No GitHub account is required.
 
 In Commander, select **?** on the Dashboard or in Commander Home, then choose **Community**. Write your message, select **Copy** and paste the text into an email. For a bug report, include your Commander version, the steps you took and what happened. Review the text before sending. You can leave out the workbook and your profile.
+
+You can also [open an issue on GitHub](https://github.com/HedgehogLab/total-battle-commander/issues/new/choose). In **Community**, choose a topic or a blank form. Filling in the title and text is optional. Text included in the link may stay in your browser history. Review your message before submitting it on GitHub. Use email for private messages.
 
 ---
 
